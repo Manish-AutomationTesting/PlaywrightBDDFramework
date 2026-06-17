@@ -1,0 +1,77 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "google-search;search-for-playwright-keyword",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Search for playwright Keyword",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I navigate to Google homepage",
+            "match": {
+              "location": "src\\tests\\stepsDefinitions\\googleSteps.ts:8"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2451583800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "I enter \"Playwright\" into the Search bar",
+            "match": {
+              "location": "src\\tests\\stepsDefinitions\\googleSteps.ts:17"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 201873700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "I click the search button",
+            "match": {
+              "location": "src\\tests\\stepsDefinitions\\googleSteps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19583999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should see search result related to \"playwright\"",
+            "match": {
+              "location": "src\\tests\\stepsDefinitions\\googleSteps.ts:27"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5015099099,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (D:\\Latest_Skill_Development\\2-Playwright\\Code\\Playwright_BDD\\Playwright_Demo\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:605:17)\n    at processTimers (node:internal/timers:541:7)"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "google-search",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Google Search",
+    "tags": [],
+    "uri": "src\\tests\\features\\googleFeature.feature"
+  }
+]
